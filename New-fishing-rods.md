@@ -7,9 +7,11 @@
 | Empty  | Gold    | String |
 | Gold | Empty  | String |
 ## [Usage]
-Catch new fishes
-Catch fishes with more rarity level
-Can catch exclusively fishes unique to that fishing rod.
+* Catch new fishes
+
+* Catch fishes with more rarity level
+
+* Can catch exclusively fishes unique to that fishing rod.
 
 # Iron fishing rod
 ## [Description]
@@ -20,9 +22,11 @@ Can catch exclusively fishes unique to that fishing rod.
 | Empty  | Iron   | String |
 | Iron   | Empty  | String |
 ## [Usage]
-Catch new fishes
-Catch fishes with more rarity level
-Can catch exclusively fishes unique to that fishing rod.
+* Catch new fishes
+
+* Catch fishes with more rarity level
+
+* Can catch exclusively fishes unique to that fishing rod.
 
 # Steel fishing rod
 ## [Description]
@@ -33,6 +37,8 @@ Can catch exclusively fishes unique to that fishing rod.
 | Empty  | Steel | String |
 | Steel| Empty  | String |
 ## [Usage]
-Catch new fishes
-Catch fishes with more rarity level
-Can catch exclusively fishes unique to that fishing rod.
+* Catch new fishes
+
+* Catch fishes with more rarity level
+
+* Can catch exclusively fishes unique to that fishing rod.
