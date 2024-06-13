@@ -15,7 +15,7 @@ Hi! My name is Garkatron. While I was playing Better Than Adventure, I wanted a 
 # Fishes Heal Amount
 ## Temporal
 
-| Tipo de Pescado          | Tamaño  | Corazones |
+| Fish                     | Size    | Hearts    |
 |--------------------------|---------|-----------|
 | Pufferfish               | 300mm   | 3         |
 | Medium Pufferfish        | 350mm   | 3.5       |
