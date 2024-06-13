@@ -45,6 +45,3 @@ Hi! My name is Garkatron. While I was playing Better Than Adventure, I wanted a 
 | Medium Cooked Goldfish   | 300mm   | 3         | 0               |
 | Large Cooked Goldfish    | 350mm   | 3.5       | 0               |
 | Cooked Fish Soup         | -       | 7         | 0               |
-
-## Last updated version (Github)
-https://github.com/Garkatron/FishingAdditions-BTA_BABRIC_MOD/releases/tag/Release-6
